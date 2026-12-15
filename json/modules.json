@@ -9,7 +9,7 @@
   "description": "An alternative to Magisk-Modules-Repo with fewer restrictions. Now larger than the original!",
   "metadata": {
     "version": 1,
-    "timestamp": 1797218245.46594
+    "timestamp": 1797295002.63674
   },
   "modules": [
     {
@@ -579,7 +579,7 @@
       "verified": false,
       "timestamp": 1685699521.0,
       "size": 494914,
-      "stars": 14,
+      "stars": 15,
       "track": {
         "type": "GIT",
         "added": 1719067837.604001,
@@ -1781,7 +1781,7 @@
       "verified": false,
       "timestamp": 1725983169.0,
       "size": 3414177,
-      "stars": 85,
+      "stars": 86,
       "track": {
         "type": "GIT",
         "added": 1719068231.151094,
@@ -1878,7 +1878,7 @@
         "service": true,
         "post_fs_data": true
       },
-      "stars": 95,
+      "stars": 96,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1719068280.947017,
@@ -2110,7 +2110,7 @@
         "action": true,
         "webroot": true
       },
-      "stars": 212,
+      "stars": 213,
       "track": {
         "type": "GIT",
         "added": 1737568533459.0,
@@ -3088,7 +3088,7 @@
       "features": {
         "service": true
       },
-      "stars": 113,
+      "stars": 114,
       "track": {
         "type": "GIT",
         "added": 1719067831.995745,
@@ -4011,7 +4011,7 @@
       "features": {
         "modconf": true
       },
-      "stars": 89,
+      "stars": 90,
       "track": {
         "type": "GIT",
         "added": 1719068059.74496,
@@ -4810,7 +4810,7 @@
       "verified": false,
       "timestamp": 1784115397.0,
       "size": 2802888,
-      "stars": 33,
+      "stars": 34,
       "track": {
         "type": "GIT",
         "added": 1719068225.667242,
@@ -4889,7 +4889,7 @@
       "features": {
         "post_fs_data": true
       },
-      "stars": 68,
+      "stars": 70,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1719068237.106092,
@@ -5269,7 +5269,7 @@
         "post_fs_data": true,
         "resetprop": true
       },
-      "stars": 132,
+      "stars": 133,
       "track": {
         "type": "GIT",
         "added": 1719068317.694499,
