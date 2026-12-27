@@ -9,7 +9,7 @@
   "description": "An alternative to Magisk-Modules-Repo with fewer restrictions. Now larger than the original!",
   "metadata": {
     "version": 1,
-    "timestamp": 1798320301.866048
+    "timestamp": 1798345606.800555
   },
   "modules": [
     {
@@ -2169,7 +2169,7 @@
         "post_fs_data": true,
         "action": true
       },
-      "stars": 457,
+      "stars": 456,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1719067581.595615,
@@ -5135,7 +5135,7 @@
       "verified": false,
       "timestamp": 1774155138.0,
       "size": 3332274,
-      "stars": 27,
+      "stars": 28,
       "track": {
         "type": "GIT",
         "added": 1719068292.839718,
