@@ -9,7 +9,7 @@
   "description": "An alternative to Magisk-Modules-Repo with fewer restrictions. Now larger than the original!",
   "metadata": {
     "version": 1,
-    "timestamp": 1798375329.436741
+    "timestamp": 1798408446.512923
   },
   "modules": [
     {
@@ -227,7 +227,7 @@
         "service": true,
         "post_fs_data": true
       },
-      "stars": 295,
+      "stars": 294,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1719067637.469871,
@@ -1702,7 +1702,7 @@
       "features": {
         "service": true
       },
-      "stars": 102,
+      "stars": 101,
       "track": {
         "type": "GIT",
         "added": 1719068208.756352,
@@ -1878,7 +1878,7 @@
         "service": true,
         "post_fs_data": true
       },
-      "stars": 96,
+      "stars": 95,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1719068280.947017,
@@ -2169,7 +2169,7 @@
         "post_fs_data": true,
         "action": true
       },
-      "stars": 456,
+      "stars": 455,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1719067581.595615,
@@ -2931,7 +2931,7 @@
       "verified": false,
       "timestamp": 1670983400.0,
       "size": 15011,
-      "stars": 30,
+      "stars": 29,
       "track": {
         "type": "GIT",
         "added": 1719067798.379322,
@@ -3906,7 +3906,7 @@
       "features": {
         "post_fs_data": true
       },
-      "stars": 50,
+      "stars": 49,
       "track": {
         "type": "GIT",
         "added": 1719068033.281516,
@@ -4717,7 +4717,7 @@
         "post_fs_data": true,
         "sepolicy": true
       },
-      "stars": 185,
+      "stars": 184,
       "track": {
         "type": "GIT",
         "added": 1719068202.547405,
@@ -5390,7 +5390,7 @@
         "action": true,
         "webroot": true
       },
-      "stars": 109,
+      "stars": 108,
       "track": {
         "type": "GIT",
         "added": 1732300680.547536,
