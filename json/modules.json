@@ -9,7 +9,7 @@
   "description": "An alternative to Magisk-Modules-Repo with fewer restrictions. Now larger than the original!",
   "metadata": {
     "version": 1,
-    "timestamp": 1798472319.636169
+    "timestamp": 1798507821.236433
   },
   "modules": [
     {
@@ -2169,7 +2169,7 @@
         "post_fs_data": true,
         "action": true
       },
-      "stars": 456,
+      "stars": 457,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1719067581.595615,
@@ -3774,27 +3774,44 @@
     {
       "id": "magisk-swapspace",
       "name": "Magisk SwapSpace",
-      "version": "v2.4",
-      "versionCode": 24,
-      "author": "chickendrop89",
-      "description": "Create a persistent swap space on android (magiskswap in terminal)",
+      "version": "3.0",
+      "versionCode": 30,
+      "author": "chkndrp",
+      "description": "Create a persistent swap space on android (use action, or magiskswap in terminal)",
       "added": 1725291379.467831,
-      "support": "https://github.com/Magisk-Modules-Alt-Repo/magisk-swapspace/issues",
-      "license": "GPL-3.0",
+      "root": {
+        "kernelsu": ">= 1.0.2",
+        "magisk": ">= 28.0"
+      },
+      "manager": {
+        "kernelsu": {
+          "min": 11986
+        },
+        "magisk": {
+          "min": 28000
+        }
+      },
+      "license": "GPL-2.0-only",
       "categories": [
         "Configurable",
         "Tweaks and Hacks",
-        "System"
+        "System",
+        "Misc"
       ],
-      "readme": "https://raw.githubusercontent.com/Magisk-Modules-Alt-Repo/magisk-swapspace/master/README.md",
+      "readme": "https://raw.githubusercontent.com/chkndrp/magisk-swapspace/master/README.md",
+      "homepage": "https://github.com/chkndrp/magisk-swapspace",
+      "support": "https://github.com/chkndrp/magisk-swapspace/issues",
+      "donate": "https://ko-fi.com/chkndrp",
       "verified": false,
-      "timestamp": 1762036449.0,
-      "size": 27562,
+      "timestamp": 1798497697.0,
+      "size": 38468,
       "permissions": [
-        "magisk.permission.SERVICE"
+        "magisk.permission.SERVICE",
+        "magisk.permission.ACTION"
       ],
       "features": {
-        "service": true
+        "service": true,
+        "action": true
       },
       "stars": 17,
       "track": {
@@ -3836,6 +3853,14 @@
           "zipUrl": "https://magisk-modules-alt-repo.github.io/json-v2/modules/magisk-swapspace/v2.4_24.zip",
           "changelog": "https://magisk-modules-alt-repo.github.io/json-v2/modules/magisk-swapspace/v2.4_24.md",
           "size": 27562
+        },
+        {
+          "timestamp": 1798497697.0,
+          "version": "3.0",
+          "versionCode": 30,
+          "zipUrl": "https://magisk-modules-alt-repo.github.io/json-v2/modules/magisk-swapspace/3.0_30.zip",
+          "changelog": "https://magisk-modules-alt-repo.github.io/json-v2/modules/magisk-swapspace/3.0_30.md",
+          "size": 38468
         }
       ]
     },
@@ -4256,7 +4281,7 @@
       "features": {
         "post_fs_data": true
       },
-      "stars": 320,
+      "stars": 319,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1719068126.207347,

@@ -33,6 +33,14 @@
       "zipUrl": "https://magisk-modules-alt-repo.github.io/json-v2/modules/magisk-swapspace/v2.4_24.zip",
       "changelog": "https://magisk-modules-alt-repo.github.io/json-v2/modules/magisk-swapspace/v2.4_24.md",
       "size": 27562
+    },
+    {
+      "timestamp": 1798497697.0,
+      "version": "3.0",
+      "versionCode": 30,
+      "zipUrl": "https://magisk-modules-alt-repo.github.io/json-v2/modules/magisk-swapspace/3.0_30.zip",
+      "changelog": "https://magisk-modules-alt-repo.github.io/json-v2/modules/magisk-swapspace/3.0_30.md",
+      "size": 38468
     }
   ]
 }
